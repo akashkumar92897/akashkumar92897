@@ -73,20 +73,6 @@ Here are some projects and development experiments from my learning journey.
 
 ---
 
-## 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/409ba5/akashkumar92897" alt="Akash's GitHub Contribution Graph" width="100%" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/akashkumar92897?tab=repositories">
-    <img src="https://img.shields.io/badge/View%20My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
----
-
 ## 🌱 Beyond Coding
 
 Apart from programming, I'm interested in:
