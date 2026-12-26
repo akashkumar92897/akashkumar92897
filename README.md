@@ -1,105 +1,121 @@
 # Hi, I'm Akash Kumar 👋
 
-### Aspiring Software Developer | Full-Stack Development | Exploring AI & FDE
+### Aspiring Software Engineer | Full-Stack Development | AI Engineering
 
-I’m an aspiring software developer passionate about building useful products, solving problems, and continuously learning new technologies.
+I'm an aspiring Software Engineer passionate about solving problems, building meaningful products, and understanding how intelligent software systems work.
 
-Currently, I'm focused on strengthening my programming fundamentals, improving problem-solving skills through Data Structures & Algorithms, and developing practical full-stack applications.
+Currently, I'm strengthening my programming fundamentals through Data Structures & Algorithms in C++, developing full-stack applications, and building my foundation in Artificial Intelligence and Machine Learning.
 
-I believe in learning by building, documenting the process, and getting better every day.
+My long-term goal is to combine software engineering and artificial intelligence to build scalable, intelligent products that solve real-world problems.
+
+I believe in learning through implementation, experimentation, and consistently documenting my journey.
 
 ---
 
-## 🚀 About Me
+## 📂 Projects & Learning Repositories
 
-- 💻 Learning and building with modern web technologies.
-- 🧠 Practising Data Structures & Algorithms using C++.
-- 🌐 Exploring Full-Stack Development.
-- 🤖 Building my foundation in Python and AI Engineering.
-- 🎯 Working towards becoming a Forward Deployed Engineer (FDE).
-- 📝 Documenting my learning journey through code and projects.
+| Repository | Description | Areas of Focus |
+|---|---|---|
+| [The&nbsp;Project&nbsp;2027&nbsp;](https://github.com/akashkumar92897/The_Project_2027) | My journey towards becoming a Software Engineer. | DSA, Full-Stack & AI Engineering |
 
 ---
 
 ## 🛠️ Technologies & Tools
 
+*Technologies I'm currently learning and planning to explore throughout my engineering journey.*
+
 ### Programming Languages
+
 <p>
-  <img src="https://skillicons.dev/icons?i=cpp,js,python,ts,java" />
+  <img src="https://skillicons.dev/icons?i=cpp,js,ts,python" />
 </p>
 
 ### Frontend Development
+
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind" />
+  <img src="https://skillicons.dev/icons?i=html,css,tailwind,react,redux,nextjs" />
 </p>
 
-### Backend & Database
+### Backend Development
+
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,sqlite" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" />
 </p>
 
-### Tools & Platforms
+### Databases & ORM
+
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel" />
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,redis,prisma" />
 </p>
 
-*Currently learning and exploring these technologies through practice and projects.*
+### Data Science & AI Engineering
 
----
+<p>
+  <img src="https://skillicons.dev/icons?i=python,sklearn,pytorch" />
+</p>
 
-## 📂 Projects & Experiments
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
 
-Here are some projects and development experiments from my learning journey.
+### Cloud & DevOps
 
-| Project | Description | Technologies |
-|---|---|---|
-| AI Fitness Tracker | A fitness application focused on workout tracking and nutrition management. | React, Strapi, SQLite |
-| Zomato Reels | A reel-style food discovery application. | MERN Stack |
-| Dev Playground | A collection of programming exercises, concepts and experiments. | C++, Python, JavaScript |
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,nginx,aws" />
+</p>
 
-🔗 [Explore All My Repositories](https://github.com/akashkumar92897?tab=repositories)
+### Version Control
 
----
-
-## 📚 My Current Learning Focus
-
-| Area | Focus |
-|---|---|
-| Data Structures & Algorithms | Problem solving, arrays, strings, linked lists, trees and more |
-| Full-Stack Development | JavaScript, React, Node.js and backend development |
-| Python | Programming fundamentals and practical applications |
-| AI Engineering | AI fundamentals, LLMs, APIs and AI-powered applications |
-| Software Engineering | Git, debugging, clean code and development practices |
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github" />
+</p>
 
 ---
 
 ## 🌱 Beyond Coding
 
-Apart from programming, I'm interested in:
+Outside software engineering, I'm interested in:
 
-- 🏋️ Fitness, strength training and calisthenics.
-- 📖 Reading books and continuous self-improvement.
-- 🎥 Content creation and documenting everyday experiences.
-- 🧩 Exploring technology, products and entrepreneurship.
+- 🏋️ Strength training, calisthenics and hybrid fitness.
+- 📖 Reading, psychology and personal development.
+- 🎥 Content creation and documenting my journey.
+- 💡 Product development, business and entrepreneurship.
+- 🌍 Exploring emerging technologies and their real-world applications.
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm always interested in connecting with fellow developers, learning from others, collaborating on projects, and sharing ideas.
+I'm always open to connecting with fellow developers, collaborating on meaningful projects, exchanging ideas, and exploring opportunities to grow as an engineer.
 
-<p>
+<p align="left">
   <a href="https://github.com/akashkumar92897">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/akashkumar92897/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.youtube.com/@akashkumar92897">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+  </a>
+  <a href="https://www.instagram.com/akashkumar92897/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://x.com/akashkumar92897/">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
   </a>
 </p>
 
 ---
 
-<p align="center">
-  <i>"Learn continuously. Build consistently. Improve every day."</i>
-</p>
+<div align="center">
 
-<p align="center">
-  Thanks for visiting my profile! ⭐
-</p>
+### Learn. Build. Solve. Evolve.
+
+*Documenting the journey of becoming a better engineer, one day at a time.*
+
+**The Project 2027 🎯**
+
+</div>
